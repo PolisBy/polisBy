@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Страховой случай — ПолисБай</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__topbar">
+      <div class="container header__topbar-inner">
+        <div class="header__topbar-info">
+          <span>Лицензия Минфина РБ № 02200/123 от 15.03.2007</span>
+          <span>г. Минск, пр. Независимости, 58</span>
+        </div>
+        <div class="lang-switch" aria-label="Выбор языка">
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru">RU</button>
+          <button type="button" class="lang-switch__btn" data-lang="by">BY</button>
+          <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container header__main">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="Логотип ПолисБай" class="logo__icon" width="42" height="42">
+        <span class="logo__text">
+          <span class="logo__name">Полис<span>Бай</span></span>
+          <span class="logo__slogan" data-i18n="brand_slogan">Защита, которой доверяют</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link" data-i18n="nav_home">Главная</a></li>
+          <li><a href="programs.html" class="nav__link" data-i18n="nav_programs">Программы</a></li>
+          <li><a href="calculator.html" class="nav__link" data-i18n="nav_calculator">Калькулятор</a></li>
+          <li><a href="claims.html" class="nav__link is-active" data-i18n="nav_claims">Страховой случай</a></li>
+          <li><a href="contacts.html" class="nav__link" data-i18n="nav_about">О компании</a></li>
+        </ul>
+        <div class="nav__mobile-extra">
+          <a href="tel:+375173004567">+375 (17) 300-45-67</a>
+          <button type="button" class="btn btn--primary" data-open-modal data-i18n="btn_request">ОСТАВИТЬ ЗАЯВКУ</button>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="header__phone">
+          <span>Единый номер 24/7</span>
+          <a href="tel:+375173004567">+375 (17) 300-45-67</a>
+        </div>
+        <button type="button" class="btn btn--primary btn--sm" data-open-modal data-i18n="btn_request">ОСТАВИТЬ ЗАЯВКУ</button>
+        <button type="button" class="burger" id="burger-btn" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--compact" style="background-image: url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&amp;fit=crop&amp;w=1600&amp;q=80');">
+      <div class="container hero__split">
+        <div class="hero__inner">
+          <span class="eyebrow eyebrow--light">Страховой случай</span>
+          <h1 class="hero__title" data-i18n="claims_hero_title">МЫ РЯДОМ, КОГДА ЭТО ВАЖНО</h1>
+          <p class="hero__subtitle">Сохраняйте спокойствие и следуйте простой пошаговой инструкции. Линия экстренной помощи работает круглосуточно.</p>
+        </div>
+
+        <div class="emergency-box">
+          <div class="emergency-box__label">Круглосуточно, без выходных</div>
+          <a href="tel:+375173004567" class="emergency-box__phone">+375 (17) 300-45-67</a>
+          <a href="tel:+375173004567" class="emergency-box__link">ПОЗВОНИТЬ СЕЙЧАС →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Порядок действий</span>
+        <h2 class="section-title" style="margin-bottom: 36px;">ЧТО ДЕЛАТЬ ПРЯМО СЕЙЧАС</h2>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-card__num">01</div>
+            <h3 class="step-card__title">Остановитесь</h3>
+            <p class="step-card__desc">Убедитесь в безопасности людей, включите аварийную сигнализацию и обозначьте место события.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-card__num">02</div>
+            <h3 class="step-card__title">Сообщите службам</h3>
+            <p class="step-card__desc">При необходимости вызовите ГАИ (102), МЧС (101) или скорую помощь (103) и зафиксируйте событие.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-card__num">03</div>
+            <h3 class="step-card__title">Позвоните нам</h3>
+            <p class="step-card__desc">Свяжитесь со специалистом «ПолисБай» и следуйте инструкциям по оформлению документов.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-card__num">04</div>
+            <h3 class="step-card__title">Подайте документы</h3>
+            <p class="step-card__desc">Передайте заявление и фото в ближайшем офисе или через электронную форму заявки.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gray">
+      <div class="container">
+        <div class="claims-split">
+          <div>
+            <span class="eyebrow">Частые вопросы</span>
+            <h2 class="section-title" style="margin-bottom: 24px;">ПОДСКАЗКИ ПО СИТУАЦИИ</h2>
+
+            <div class="filters-bar__tabs" id="situation-tabs" role="tablist">
+              <button type="button" class="tab-btn is-active" data-situation="auto">ДТП / Авто</button>
+              <button type="button" class="tab-btn" data-situation="health">Здоровье</button>
+              <button type="button" class="tab-btn" data-situation="property">Имущество</button>
+              <button type="button" class="tab-btn" data-situation="travel">Поездки</button>
+            </div>
+
+            <div class="situation-card" id="situation-card">
+              <h3 class="situation-card__title" id="situation-title">ДТП / Авто</h3>
+              <p class="situation-card__text" id="situation-text">
+                Не перемещайте транспортное средство до приезда ГАИ или составления европротокола (при ущербе до 800 евро и согласии обоих водителей). Сделайте фото повреждений и свяжитесь с нами.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="faq-accordion" id="faq-accordion">
+              <h3 class="faq-item__header">Какие документы нужны для выплаты?</h3>
+              <div class="faq-item__body">
+                <p>Заявление о наступлении страхового случая, действующий страховой полис, паспорт и документы компетентных органов (справка ГАИ, акт ЖЭС или медицинское заключение).</p>
+              </div>
+
+              <h3 class="faq-item__header">Как быстро рассматривается обращение?</h3>
+              <div class="faq-item__body">
+                <p>Стандартный срок рассмотрения полного пакета документов и принятия решения о выплате составляет до 48 часов в рабочие дни.</p>
+              </div>
+
+              <h3 class="faq-item__header">Можно ли подать заявление онлайн?</h3>
+              <div class="faq-item__body">
+                <p>Да, первичное уведомление и копии документов можно направить через специалиста контакт-центра, а по программе Автокаско мелкие повреждения до 2 раз в год оформляются без справок ГАИ.</p>
+              </div>
+
+              <h3 class="faq-item__header">Что делать, если событие произошло за границей?</h3>
+              <div class="faq-item__body">
+                <p>Перед обращением в зарубежную клинику обязательно позвоните по номеру круглосуточного ассистанса, указанному в вашем полисе выезжающего за рубеж, для согласования оплаты.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">
+            <img src="img/logo.svg" alt="ПолисБай" class="logo__icon" width="42" height="42">
+            <span class="logo__text">
+              <span class="logo__name">Полис<span>Бай</span></span>
+              <span class="logo__slogan" data-i18n="brand_slogan">Защита, которой доверяют</span>
+            </span>
+          </a>
+          <p class="footer__desc">Надёжное страхование жизни, авто, имущества и путешествий по всей Республике Беларусь.</p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social" aria-label="VK">VK</a>
+            <a href="#" class="footer__social" aria-label="Telegram">TG</a>
+            <a href="#" class="footer__social" aria-label="Instagram">IG</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__title">Навигация</h3>
+          <ul class="footer__links">
+            <li><a href="programs.html">Программы страхования</a></li>
+            <li><a href="calculator.html">Онлайн-калькулятор</a></li>
+            <li><a href="claims.html">Страховой случай</a></li>
+            <li><a href="contacts.html">О компании и филиалы</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__links">
+            <li>г. Минск, пр. Независимости, 58</li>
+            <li><a href="tel:+375173004567">+375 (17) 300-45-67</a></li>
+            <li><a href="mailto:info@polisby.by">info@polisby.by</a></li>
+            <li>Пн–Пт: 09:00–19:00</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Документы</h3>
+          <ul class="footer__links">
+            <li><a href="claims.html">Правила страхования</a></li>
+            <li><a href="contacts.html">Лицензия Минфина РБ</a></li>
+            <li><a href="contacts.html">Политика конфиденциальности</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2027 ЗАСО «ПолисБай». Все права защищены.</span>
+        <span>г. Минск, Республика Беларусь</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="quote-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="modal-close" aria-label="Закрыть окно">×</button>
+      <h2 class="modal__title" id="modal-title">ОФОРМИТЬ ПОЛИС</h2>
+      <p class="modal__subtitle">Оставьте номер телефона, и менеджер подготовит персональный расчёт.</p>
+      <form class="js-lead-form">
+        <div class="form-group">
+          <label class="form-group__label" for="modal-name">Ваше имя</label>
+          <input type="text" id="modal-name" class="input" name="name" placeholder="Александр" required>
+        </div>
+        <div class="form-group">
+          <label class="form-group__label" for="modal-phone">Телефон</label>
+          <input type="tel" id="modal-phone" class="input" name="phone" placeholder="+375 (29) ___-__-__" required>
+        </div>
+        <div class="form-group">
+          <label class="form-group__label" for="modal-type">Вид страхования</label>
+          <select id="modal-type" class="select" name="type">
+            <option value="Автокаско / ОСГО">Автокаско / ОСГО</option>
+            <option value="ДМС Здоровье">ДМС «Здоровье»</option>
+            <option value="Страхование имущества">Страхование имущества</option>
+            <option value="Путешествия">Путешествия</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary" style="width: 100%;">ОТПРАВИТЬ ЗАЯВКУ</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/claims.js"></script>
+</body>
+</html>

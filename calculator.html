@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Онлайн-калькулятор полиса — ПолисБай</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__topbar">
+      <div class="container header__topbar-inner">
+        <div class="header__topbar-info">
+          <span>Лицензия Минфина РБ № 02200/123 от 15.03.2007</span>
+          <span>г. Минск, пр. Независимости, 58</span>
+        </div>
+        <div class="lang-switch" aria-label="Выбор языка">
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru">RU</button>
+          <button type="button" class="lang-switch__btn" data-lang="by">BY</button>
+          <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container header__main">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="Логотип ПолисБай" class="logo__icon" width="42" height="42">
+        <span class="logo__text">
+          <span class="logo__name">Полис<span>Бай</span></span>
+          <span class="logo__slogan" data-i18n="brand_slogan">Защита, которой доверяют</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link" data-i18n="nav_home">Главная</a></li>
+          <li><a href="programs.html" class="nav__link" data-i18n="nav_programs">Программы</a></li>
+          <li><a href="calculator.html" class="nav__link is-active" data-i18n="nav_calculator">Калькулятор</a></li>
+          <li><a href="claims.html" class="nav__link" data-i18n="nav_claims">Страховой случай</a></li>
+          <li><a href="contacts.html" class="nav__link" data-i18n="nav_about">О компании</a></li>
+        </ul>
+        <div class="nav__mobile-extra">
+          <a href="tel:+375173004567">+375 (17) 300-45-67</a>
+          <button type="button" class="btn btn--primary" data-open-modal data-i18n="btn_request">ОСТАВИТЬ ЗАЯВКУ</button>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="header__phone">
+          <span>Единый номер 24/7</span>
+          <a href="tel:+375173004567">+375 (17) 300-45-67</a>
+        </div>
+        <button type="button" class="btn btn--primary btn--sm" data-open-modal data-i18n="btn_request">ОСТАВИТЬ ЗАЯВКУ</button>
+        <button type="button" class="burger" id="burger-btn" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--compact" style="background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1600&amp;q=80');">
+      <div class="container">
+        <div class="hero__inner">
+          <span class="eyebrow eyebrow--light">Онлайн-калькулятор</span>
+          <h1 class="hero__title" data-i18n="calc_hero_title">СТОИМОСТЬ ЗА 1 МИНУТУ</h1>
+          <p class="hero__subtitle">Укажите параметры — система сразу рассчитает предварительную стоимость полиса в BYN с учётом онлайн-скидки.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gray">
+      <div class="container">
+        <div class="calc-layout">
+          <div class="calc-layout__panel">
+            <span class="eyebrow">Шаг 01 / 02</span>
+            <h2 class="section-title" style="margin-bottom: 28px;">ПАРАМЕТРЫ ПОЛИСА</h2>
+
+            <div class="form-group">
+              <label class="form-group__label" for="calc-program">Программа страхования</label>
+              <select id="calc-program" class="select">
+                <option value="kasko" data-rate="0.022">Автокаско / ОСГО</option>
+                <option value="dms" data-rate="0.016">ДМС «Здоровье»</option>
+                <option value="property" data-rate="0.008">Страхование имущества</option>
+                <option value="travel" data-rate="0.005">Путешествия</option>
+                <option value="accident" data-rate="0.011">Несчастный случай</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <span class="form-group__label">Срок действия полиса</span>
+              <div class="term-pills" id="term-pills">
+                <button type="button" class="term-pills__btn" data-term="0.35" data-label="3 месяца">3 месяца</button>
+                <button type="button" class="term-pills__btn" data-term="0.6" data-label="6 месяцев">6 месяцев</button>
+                <button type="button" class="term-pills__btn is-active" data-term="1" data-label="1 год">1 год</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="slider-header">
+                <label class="form-group__label" style="margin-bottom: 0;">Страховая сумма</label>
+                <span class="slider-header__value" id="amount-display">50 000 BYN</span>
+              </div>
+              <div id="amount-slider"></div>
+              <div class="slider-bounds">
+                <span>10 000 BYN</span>
+                <span>100 000 BYN</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-group__label" for="calc-date">Дата начала действия полиса</label>
+              <input type="text" id="calc-date" class="input" placeholder="Выберите дату" readonly>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 0;">
+              <span class="form-group__label">Дополнительная защита</span>
+              <label class="custom-check">
+                <span class="custom-check__left">
+                  <input type="checkbox" class="js-calc-option" value="80">
+                  <span class="custom-check__box"></span>
+                  <span>Помощь на дороге / поддержка 24/7</span>
+                </span>
+                <span class="custom-check__price">+80 BYN</span>
+              </label>
+              <label class="custom-check">
+                <span class="custom-check__left">
+                  <input type="checkbox" class="js-calc-option" value="45">
+                  <span class="custom-check__box"></span>
+                  <span>Расширение защиты от несчастных случаев</span>
+                </span>
+                <span class="custom-check__price">+45 BYN</span>
+              </label>
+              <label class="custom-check">
+                <span class="custom-check__left">
+                  <input type="checkbox" class="js-calc-option" value="65">
+                  <span class="custom-check__box"></span>
+                  <span>Без франшизы (100% покрытие ущерба)</span>
+                </span>
+                <span class="custom-check__price">+65 BYN</span>
+              </label>
+            </div>
+          </div>
+
+          <aside class="calc-layout__summary">
+            <span class="eyebrow eyebrow--light">Ваш расчёт</span>
+            <h3 style="font-size: 20px; font-weight: 700;">Стоимость полиса</h3>
+            <div class="calc-layout__total-row">
+              <span class="calc-layout__total-num" id="calc-total">935</span>
+              <span>BYN / <span id="summary-term">1 год</span></span>
+            </div>
+
+            <ul class="calc-layout__breakdown">
+              <li><span>Базовая защита</span><strong id="summary-base">1 100 BYN</strong></li>
+              <li><span>Дополнительные опции</span><strong id="summary-options">0 BYN</strong></li>
+              <li><span>Онлайн-скидка (15%)</span><strong id="summary-discount">−165 BYN</strong></li>
+            </ul>
+
+            <form id="calc-order-form">
+              <div class="form-group">
+                <label class="form-group__label" for="calc-name">Ваше имя</label>
+                <input type="text" id="calc-name" class="input input--dark" placeholder="Александр" required>
+              </div>
+              <div class="form-group">
+                <label class="form-group__label" for="calc-phone">Телефон</label>
+                <input type="tel" id="calc-phone" class="input input--dark" placeholder="+375 (__) ___-__-__" required>
+              </div>
+              <button type="submit" class="btn btn--primary" style="width: 100%;">ОФОРМИТЬ ПОЛИС</button>
+              <p style="font-size: 12px; color: #9CA3AF; margin-top: 12px;">Расчёт предварительный. Точную стоимость подтвердит специалист.</p>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">
+            <img src="img/logo.svg" alt="ПолисБай" class="logo__icon" width="42" height="42">
+            <span class="logo__text">
+              <span class="logo__name">Полис<span>Бай</span></span>
+              <span class="logo__slogan" data-i18n="brand_slogan">Защита, которой доверяют</span>
+            </span>
+          </a>
+          <p class="footer__desc">Надёжное страхование жизни, авто, имущества и путешествий по всей Республике Беларусь.</p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social" aria-label="VK">VK</a>
+            <a href="#" class="footer__social" aria-label="Telegram">TG</a>
+            <a href="#" class="footer__social" aria-label="Instagram">IG</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__title">Навигация</h3>
+          <ul class="footer__links">
+            <li><a href="programs.html">Программы страхования</a></li>
+            <li><a href="calculator.html">Онлайн-калькулятор</a></li>
+            <li><a href="claims.html">Страховой случай</a></li>
+            <li><a href="contacts.html">О компании и филиалы</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__links">
+            <li>г. Минск, пр. Независимости, 58</li>
+            <li><a href="tel:+375173004567">+375 (17) 300-45-67</a></li>
+            <li><a href="mailto:info@polisby.by">info@polisby.by</a></li>
+            <li>Пн–Пт: 09:00–19:00</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Документы</h3>
+          <ul class="footer__links">
+            <li><a href="claims.html">Правила страхования</a></li>
+            <li><a href="contacts.html">Лицензия Минфина РБ</a></li>
+            <li><a href="contacts.html">Политика конфиденциальности</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2027 ЗАСО «ПолисБай». Все права защищены.</span>
+        <span>г. Минск, Республика Беларусь</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="quote-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="modal-close" aria-label="Закрыть окно">×</button>
+      <h2 class="modal__title" id="modal-title">ОФОРМИТЬ ПОЛИС</h2>
+      <p class="modal__subtitle">Оставьте номер телефона, и менеджер подготовит персональный расчёт.</p>
+      <form class="js-lead-form">
+        <div class="form-group">
+          <label class="form-group__label" for="modal-name">Ваше имя</label>
+          <input type="text" id="modal-name" class="input" name="name" placeholder="Александр" required>
+        </div>
+        <div class="form-group">
+          <label class="form-group__label" for="modal-phone">Телефон</label>
+          <input type="tel" id="modal-phone" class="input" name="phone" placeholder="+375 (29) ___-__-__" required>
+        </div>
+        <div class="form-group">
+          <label class="form-group__label" for="modal-type">Вид страхования</label>
+          <select id="modal-type" class="select" name="type">
+            <option value="Автокаско / ОСГО">Автокаско / ОСГО</option>
+            <option value="ДМС Здоровье">ДМС «Здоровье»</option>
+            <option value="Страхование имущества">Страхование имущества</option>
+            <option value="Путешествия">Путешествия</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary" style="width: 100%;">ОТПРАВИТЬ ЗАЯВКУ</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/calculator.js"></script>
+</body>
+</html>
