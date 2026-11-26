@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<branches>
+	<branch id="minsk-main" index="01" city="Минск" type="Головной офис">
+		<name>Центральный офис</name>
+		<address>г. Минск, пр. Независимости, 58</address>
+		<phone>+375 (17) 300-45-67</phone>
+		<schedule>Пн–Пт: 09:00–19:00, Сб: 10:00–16:00</schedule>
+		<lat>53.916811</lat>
+		<lon>27.583918</lon>
+	</branch>
+
+	<branch id="minsk-denisovskaya" index="02" city="Минск" type="Центр урегулирования">
+		<name>Офис «Денисовский»</name>
+		<address>г. Минск, ул. Денисовская, 8</address>
+		<phone>+375 (17) 300-45-68</phone>
+		<schedule>Пн–Пт: 09:00–18:00</schedule>
+		<lat>53.875842</lat>
+		<lon>27.571421</lon>
+	</branch>
+
+	<branch id="minsk-west" index="03" city="Минск" type="Офис продаж">
+		<name>Офис «Запад»</name>
+		<address>г. Минск, ул. Притыцкого, 29</address>
+		<phone>+375 (17) 300-45-69</phone>
+		<schedule>Пн–Сб: 09:00–20:00</schedule>
+		<lat>53.908215</lat>
+		<lon>27.484732</lon>
+	</branch>
+
+	<branch id="brest" index="04" city="Брест" type="Областной филиал">
+		<name>Брестский филиал</name>
+		<address>г. Брест, ул. Советская, 68</address>
+		<phone>+375 (162) 55-12-34</phone>
+		<schedule>Пн–Пт: 09:00–18:00</schedule>
+		<lat>52.093754</lat>
+		<lon>23.692412</lon>
+	</branch>
+
+	<branch id="vitebsk" index="05" city="Витебск" type="Областной филиал">
+		<name>Витебский филиал</name>
+		<address>г. Витебск, пр. Фрунзе, 18</address>
+		<phone>+375 (212) 60-14-20</phone>
+		<schedule>Пн–Пт: 09:00–18:00</schedule>
+		<lat>55.191255</lat>
+		<lon>30.214562</lon>
+	</branch>
+
+	<branch id="gomel" index="06" city="Гомель" type="Областной филиал">
+		<name>Гомельский филиал</name>
+		<address>г. Гомель, ул. Советская, 39</address>
+		<phone>+375 (232) 75-18-90</phone>
+		<schedule>Пн–Пт: 09:00–18:00</schedule>
+		<lat>52.434512</lat>
+		<lon>31.004821</lon>
+	</branch>
+
+	<branch id="grodno" index="07" city="Гродно" type="Областной филиал">
+		<name>Гродненский филиал</name>
+		<address>г. Гродно, ул. Элизы Ожешко, 22</address>
+		<phone>+375 (152) 72-41-10</phone>
+		<schedule>Пн–Пт: 09:00–18:00</schedule>
+		<lat>53.683412</lat>
+		<lon>23.839125</lon>
+	</branch>
+
+	<branch id="mogilev" index="08" city="Могилёв" type="Областной филиал">
+		<name>Могилёвский филиал</name>
+		<address>г. Могилёв, ул. Первомайская, 31</address>
+		<phone>+375 (222) 44-19-80</phone>
+		<schedule>Пн–Пт: 09:00–18:00</schedule>
+		<lat>53.900712</lat>
+		<lon>30.331345</lon>
+	</branch>
+</branches>

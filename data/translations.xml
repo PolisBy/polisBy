@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<translations>
+	<item key="brand_slogan">
+		<ru>Защита, которой доверяют</ru>
+		<by>Абарона, якой давяраюць</by>
+		<en>Protection you can trust</en>
+	</item>
+	<item key="nav_home">
+		<ru>Главная</ru>
+		<by>Галоўная</by>
+		<en>Home</en>
+	</item>
+	<item key="nav_programs">
+		<ru>Программы</ru>
+		<by>Праграмы</by>
+		<en>Programs</en>
+	</item>
+	<item key="nav_calculator">
+		<ru>Калькулятор</ru>
+		<by>Калькулятар</by>
+		<en>Calculator</en>
+	</item>
+	<item key="nav_claims">
+		<ru>Страховой случай</ru>
+		<by>Страхавы выпадак</by>
+		<en>Claims</en>
+	</item>
+	<item key="nav_about">
+		<ru>О компании</ru>
+		<by>Пра кампанію</by>
+		<en>About Us</en>
+	</item>
+	<item key="btn_request">
+		<ru>ОСТАВИТЬ ЗАЯВКУ</ru>
+		<by>ПАКІНУЦЬ ЗАЯЎКУ</by>
+		<en>GET A QUOTE</en>
+	</item>
+	<item key="hero_eyebrow">
+		<ru>СТРАХОВАЯ КОМПАНИЯ №1 В МИНСКЕ</ru>
+		<by>СТРАХАВАЯ КАМПАНІЯ №1 У МІНСКУ</by>
+		<en>INSURANCE COMPANY #1 IN MINSK</en>
+	</item>
+	<item key="hero_title">
+		<ru>НАДЁЖНОЕ СТРАХОВАНИЕ ДЛЯ ЖИЗНИ И АВТО</ru>
+		<by>НАДЗЕЙНАЕ СТРАХАВАННЕ ДЛЯ ЖЫЦЦЯ І АЎТО</by>
+		<en>RELIABLE INSURANCE FOR LIFE &amp; AUTO</en>
+	</item>
+	<item key="hero_subtitle">
+		<ru>Защита, которой доверяют по всей Беларуси. Оформите полис онлайн за 3 минуты.</ru>
+		<by>Абарона, якой давяраюць па ўсёй Беларусі. Аформіце поліс анлайн за 3 хвіліны.</by>
+		<en>Trusted protection across Belarus. Issue your policy online in 3 minutes.</en>
+	</item>
+	<item key="btn_calc">
+		<ru>РАССЧИТАТЬ СТОИМОСТЬ</ru>
+		<by>РАЗЛІЧЫЦЬ КОШТ</by>
+		<en>CALCULATE PRICE</en>
+	</item>
+	<item key="btn_all_programs">
+		<ru>ВСЕ ПРОГРАММЫ</ru>
+		<by>УСЕ ПРАГРАМЫ</by>
+		<en>ALL PROGRAMS</en>
+	</item>
+	<item key="programs_title">
+		<ru>ПРОГРАММЫ НАШЕЙ КОМПАНИИ</ru>
+		<by>ПРАГРАМЫ НАШАЙ КАМПАНІІ</by>
+		<en>OUR INSURANCE PROGRAMS</en>
+	</item>
+	<item key="programs_hero_title">
+		<ru>ЗАЩИТА ДЛЯ КАЖДОГО</ru>
+		<by>АБАРОНА ДЛЯ КОЖНАГА</by>
+		<en>PROTECTION FOR EVERYONE</en>
+	</item>
+	<item key="calc_hero_title">
+		<ru>СТОИМОСТЬ ЗА 1 МИНУТУ</ru>
+		<by>КОШТ ЗА 1 ХВІЛІНУ</by>
+		<en>QUOTE IN 1 MINUTE</en>
+	</item>
+	<item key="claims_hero_title">
+		<ru>МЫ РЯДОМ, КОГДА ЭТО ВАЖНО</ru>
+		<by>МЫ ПОБАЧ, КАЛІ ГЭТА ВАЖНА</by>
+		<en>WE ARE HERE WHEN IT MATTERS</en>
+	</item>
+	<item key="about_hero_title">
+		<ru>УВЕРЕННОСТЬ НАЧИНАЕТСЯ С ДОВЕРИЯ</ru>
+		<by>УПЭЎНЕНАСЦЬ ПАЧЫНАЕЦЦА З ДАВЕРУ</by>
+		<en>CONFIDENCE STARTS WITH TRUST</en>
+	</item>
+	<item key="branches_title">
+		<ru>ОФИСЫ И ФИЛИАЛЫ</ru>
+		<by>ОФІСЫ І ФІЛІЯЛЫ</by>
+		<en>OFFICES &amp; BRANCHES</en>
+	</item>
+</translations>

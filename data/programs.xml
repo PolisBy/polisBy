@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<programs>
+	<program id="kasko" index="01" category="auto" audience="private" popular="true">
+		<title>Автокаско / ОСГО</title>
+		<title_by>Аўтакаска / АСГА</title_by>
+		<title_en>Auto Casco / MTPL</title_en>
+		<short_desc>Комплексная защита автомобиля, водителя и пассажиров на любой дороге.</short_desc>
+		<price_from>95</price_from>
+		<rate>0.022</rate>
+		<unit>BYN</unit>
+		<image>https://images.unsplash.com/photo-1549317661-bd82c8ce0729?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+		<icon>car</icon>
+		<features>
+			<feature>Выплата без справок ГАИ (до 2 раз)</feature>
+			<feature>Эвакуатор и техпомощь 24/7 по РБ</feature>
+			<feature>Ремонт на официальных СТО дилера</feature>
+		</features>
+	</program>
+
+	<program id="dms" index="02" category="health" audience="private" popular="true">
+		<title>ДМС «Здоровье»</title>
+		<title_by>ДМС «Здароўе»</title_by>
+		<title_en>Health Insurance</title_en>
+		<short_desc>Качественная медицина в лучших клиниках Минска и областей без очередей.</short_desc>
+		<price_from>120</price_from>
+		<rate>0.016</rate>
+		<unit>BYN</unit>
+		<image>https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+		<icon>shield-heart</icon>
+		<features>
+			<feature>120+ коммерческих и госклиник</feature>
+			<feature>Выезд врача на дом и телемедицина</feature>
+			<feature>Стоматология и диагностика МРТ/КТ</feature>
+		</features>
+	</program>
+
+	<program id="property" index="03" category="property" audience="private" popular="true">
+		<title>Страхование имущества</title>
+		<title_by>Страхаванне маёмасці</title_by>
+		<title_en>Property Insurance</title_en>
+		<short_desc>Спокойствие за квартиру, загородный дом, отделку и всё, что ценно для семьи.</short_desc>
+		<price_from>45</price_from>
+		<rate>0.008</rate>
+		<unit>BYN</unit>
+		<image>https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+		<icon>home</icon>
+		<features>
+			<feature>Оформление онлайн без осмотра</feature>
+			<feature>Защита ремонта, мебели и техники</feature>
+			<feature>Гражданская ответственность перед соседями</feature>
+		</features>
+	</program>
+
+	<program id="travel" index="04" category="travel" audience="private" popular="false">
+		<title>Путешествия</title>
+		<title_by>Падарожжы</title_by>
+		<title_en>Travel Insurance</title_en>
+		<short_desc>Надёжная медицинская и юридическая поддержка в поездках по всему миру.</short_desc>
+		<price_from>18</price_from>
+		<rate>0.005</rate>
+		<unit>BYN</unit>
+		<image>https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+		<icon>globe</icon>
+		<features>
+			<feature>Покрытие во всех странах (Шенген, мир)</feature>
+			<feature>Круглосуточный ассистанс на русском языке</feature>
+			<feature>Активный спорт и защита багажа</feature>
+		</features>
+	</program>
+
+	<program id="accident" index="05" category="health" audience="private" popular="false">
+		<title>Несчастный случай</title>
+		<title_by>Няшчасны выпадак</title_by>
+		<title_en>Accident Protection</title_en>
+		<short_desc>Финансовая поддержка для всей семьи при травмах и непредвиденных ситуациях.</short_desc>
+		<price_from>36</price_from>
+		<rate>0.011</rate>
+		<unit>BYN</unit>
+		<image>https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+		<icon>shield</icon>
+		<features>
+			<feature>Полис для взрослых и детей от 1 года</feature>
+			<feature>Гибкие страховые суммы до 100 000 BYN</feature>
+			<feature>Быстрая онлайн-выплата на карту</feature>
+		</features>
+	</program>
+
+	<program id="fleet" index="06" category="auto" audience="business" popular="false">
+		<title>Корпоративный автопарк</title>
+		<title_by>Карпаратыўны аўтапарк</title_by>
+		<title_en>Corporate Fleet</title_en>
+		<short_desc>Специальные тарифы КАСКО и ОСГО для служебного и коммерческого транспорта.</short_desc>
+		<price_from>420</price_from>
+		<rate>0.025</rate>
+		<unit>BYN</unit>
+		<image>https://images.unsplash.com/photo-1580674285054-bed31e145f59?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+		<icon>car</icon>
+		<features>
+			<feature>Скидка до 25% от 5 единиц техники</feature>
+			<feature>Персональный менеджер урегулирования</feature>
+			<feature>Удобный электронный документооборот</feature>
+		</features>
+	</program>
+
+	<program id="corp-dms" index="07" category="health" audience="business" popular="false">
+		<title>ДМС для сотрудников</title>
+		<title_by>ДМС для супрацоўнікаў</title_by>
+		<title_en>Corporate Health Care</title_en>
+		<short_desc>Эффективный элемент социального пакета для удержания и мотивации команды.</short_desc>
+		<price_from>290</price_from>
+		<rate>0.018</rate>
+		<unit>BYN</unit>
+		<image>https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+		<icon>shield-heart</icon>
+		<features>
+			<feature>Гибкое наполнение программ под бюджет</feature>
+			<feature>Налоговые льготы согласно НК РБ</feature>
+			<feature>Обслуживание по всей Беларуси</feature>
+		</features>
+	</program>
+
+	<program id="cargo" index="08" category="property" audience="business" popular="false">
+		<title>Офисы и грузы</title>
+		<title_by>Офісы і грузы</title_by>
+		<title_en>Commercial Property &amp; Cargo</title_en>
+		<short_desc>Защита складских комплексов, оборудования, товарных запасов и грузоперевозок.</short_desc>
+		<price_from>310</price_from>
+		<rate>0.014</rate>
+		<unit>BYN</unit>
+		<image>https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+		<icon>home</icon>
+		<features>
+			<feature>Покрытие всех рисков при транспортировке</feature>
+			<feature>Страхование коммерческой недвижимости</feature>
+			<feature>Индивидуальный расчёт франшизы</feature>
+		</features>
+	</program>
+</programs>
