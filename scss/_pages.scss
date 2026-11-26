@@ -1,0 +1,1131 @@
+﻿// Главная Hero-секция и компактный Hero внутренних страниц
+.hero {
+    position: relative;
+    background-color: $color-dark;
+    color: $color-light;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0 140px;
+
+    @include mobile {
+        padding: 64px 0 80px;
+    }
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(90deg, rgba(24, 25, 27, 0.94) 0%, rgba(24, 25, 27, 0.78) 52%, rgba(24, 25, 27, 0.42) 100%);
+    }
+
+    &--compact {
+        padding: 68px 0;
+
+        @include mobile {
+            padding: 48px 0;
+        }
+    }
+
+    &__inner {
+        position: relative;
+        z-index: 2;
+        max-width: 650px;
+    }
+
+    &__title {
+        font-family: $font-heading;
+        font-size: 60px;
+        font-weight: 700;
+        line-height: 1.04;
+        text-transform: uppercase;
+        margin-bottom: 20px;
+
+        @include tablet {
+            font-size: 46px;
+        }
+
+        @include mobile {
+            font-size: 36px;
+        }
+    }
+
+    &__subtitle {
+        font-size: 16px;
+        color: $color-text-light;
+        margin-bottom: 32px;
+        max-width: 520px;
+    }
+
+    &__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    &__split {
+        position: relative;
+        z-index: 2;
+        @include flex-between;
+        gap: 40px;
+
+        @include tablet {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+}
+
+// Наезжающая полоса 4 преимуществ
+.trust-strip {
+    position: relative;
+    z-index: 5;
+    margin-top: -68px;
+
+    @include tablet {
+        margin-top: -40px;
+    }
+
+    @include mobile {
+        margin-top: 24px;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.14);
+
+        @include tablet {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @include mobile {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    &__item {
+        background-color: $color-dark-card;
+        color: $color-light;
+        padding: 32px 26px;
+        border-right: 1px solid $color-dark-border;
+
+        &:last-child {
+            border-right: none;
+        }
+
+        &--accent {
+            background-color: $color-primary;
+            border-right: none;
+        }
+    }
+
+    &__value {
+        font-family: $font-heading;
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 1;
+        color: $color-primary;
+        margin-bottom: 10px;
+
+        .trust-strip__item--accent & {
+            color: $color-light;
+        }
+    }
+
+    &__label {
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        margin-bottom: 6px;
+    }
+
+    &__desc {
+        font-size: 13px;
+        color: $color-text-light;
+
+        .trust-strip__item--accent & {
+            color: rgba(255, 255, 255, 0.88);
+        }
+    }
+}
+
+// Сетка карточек программ
+.programs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+
+    @include tablet {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include mobile {
+        grid-template-columns: 1fr;
+    }
+}
+
+.program-card {
+    display: flex;
+    flex-direction: column;
+    background-color: $color-light;
+    border: 1px solid $color-border;
+    border-radius: $radius-sm;
+    overflow: hidden;
+    transition: transform $transition, box-shadow $transition, border-color $transition;
+
+    &:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 36px rgba(24, 25, 27, 0.08);
+        border-color: $color-primary;
+    }
+
+    &__media {
+        position: relative;
+        height: 205px;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+    }
+
+    &:hover &__media img {
+        transform: scale(1.05);
+    }
+
+    &__badge {
+        position: absolute;
+        left: 18px;
+        bottom: 18px;
+        width: 44px;
+        height: 44px;
+        background-color: $color-primary;
+        color: $color-light;
+        border-radius: $radius-sm;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 6px 14px rgba(37, 99, 235, 0.35);
+
+        svg {
+            width: 22px;
+            height: 22px;
+        }
+    }
+
+    &__body {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        padding: 24px;
+    }
+
+    &__head {
+        @include flex-between;
+        align-items: baseline;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    &__title {
+        font-size: 19px;
+        font-weight: 700;
+    }
+
+    &__index {
+        font-size: 12px;
+        font-weight: 700;
+        color: $color-primary;
+    }
+
+    &__desc {
+        font-size: 14px;
+        color: $color-text-muted;
+        margin-bottom: 16px;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        margin-bottom: 20px;
+        font-size: 13px;
+        color: $color-text;
+
+        li::before {
+            content: "✓";
+            color: $color-primary;
+            font-weight: 700;
+            margin-right: 8px;
+        }
+    }
+
+    &__footer {
+        margin-top: auto;
+        padding-top: 16px;
+        border-top: 1px solid $color-border;
+        @include flex-between;
+        gap: 10px;
+    }
+
+    &__price {
+        font-family: $font-heading;
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    &__btns {
+        display: flex;
+        gap: 8px;
+    }
+}
+
+// Секция О компании с коллажем и синей рамкой
+.about-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+
+    @include tablet {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    &__collage {
+        position: relative;
+        padding: 24px 24px 48px 36px;
+
+        @include mobile {
+            padding: 16px;
+        }
+    }
+
+    &__frame {
+        position: absolute;
+        top: 0;
+        left: 12px;
+        width: 72%;
+        height: 85%;
+        border: 14px solid $color-primary;
+        z-index: 1;
+    }
+
+    &__main-img {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        height: 360px;
+        object-fit: cover;
+        border-radius: $radius-sm;
+        box-shadow: 0 18px 36px rgba(0, 0, 0, 0.14);
+
+        @include mobile {
+            height: 260px;
+        }
+    }
+
+    &__sub-img {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        z-index: 3;
+        width: 200px;
+        height: 150px;
+        object-fit: cover;
+        border: 5px solid $color-light;
+        border-radius: $radius-sm;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.16);
+
+        @include mobile {
+            display: none;
+        }
+    }
+
+    &__text {
+        color: $color-text-muted;
+        margin: 18px 0 28px;
+    }
+
+    &__stats {
+        display: flex;
+        gap: 48px;
+        margin-bottom: 28px;
+    }
+
+    &__stat-val {
+        font-family: $font-heading;
+        font-size: 38px;
+        font-weight: 700;
+        color: $color-primary;
+        line-height: 1;
+    }
+
+    &__stat-label {
+        font-size: 13px;
+        color: $color-text-muted;
+        margin-top: 6px;
+    }
+}
+
+// Тарифы
+.tariffs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+
+    @include tablet {
+        grid-template-columns: 1fr;
+    }
+}
+
+.tariff-card {
+    background-color: $color-light;
+    border: 1px solid $color-border;
+    border-radius: $radius-sm;
+    padding: 28px;
+    transition: transform $transition, box-shadow $transition;
+
+    &--featured {
+        border: 2px solid $color-primary;
+        box-shadow: 0 16px 36px rgba(37, 99, 235, 0.12);
+    }
+
+    &:hover {
+        transform: translateY(-4px);
+    }
+
+    &__top {
+        @include flex-between;
+        margin-bottom: 22px;
+    }
+
+    &__icon {
+        width: 44px;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: $color-primary-soft;
+        color: $color-primary;
+        border-radius: $radius-sm;
+    }
+
+    &__num {
+        background-color: $color-primary;
+        color: $color-light;
+        font-size: 12px;
+        font-weight: 700;
+        padding: 5px 9px;
+        border-radius: $radius-sm;
+    }
+
+    &__title {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 6px;
+    }
+
+    &__desc {
+        font-size: 13px;
+        color: $color-text-muted;
+        margin-bottom: 24px;
+    }
+
+    &__bottom {
+        @include flex-between;
+        padding-top: 16px;
+        border-top: 1px solid $color-border;
+    }
+
+    &__price {
+        font-family: $font-heading;
+        font-size: 24px;
+        font-weight: 700;
+    }
+}
+
+// Промо-блок с формой заявки
+.promo-card {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    background-color: $color-light;
+    border: 1px solid $color-border;
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+
+    @include tablet {
+        grid-template-columns: 1fr;
+    }
+
+    &__img {
+        width: 100%;
+        height: 100%;
+        min-height: 320px;
+        object-fit: cover;
+    }
+
+    &__content {
+        padding: 44px;
+
+        @include mobile {
+            padding: 24px;
+        }
+    }
+
+    &__title {
+        font-family: $font-heading;
+        font-size: 36px;
+        line-height: 1.1;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+
+        span {
+            color: $color-primary;
+        }
+    }
+
+    &__desc {
+        font-size: 14px;
+        color: $color-text-muted;
+        margin-bottom: 24px;
+    }
+}
+
+// Формы и кастомные элементы управления
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+
+    @include mobile {
+        grid-template-columns: 1fr;
+    }
+}
+
+.form-group {
+    margin-bottom: 18px;
+
+    &__label {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+}
+
+.input,
+.select,
+.textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid $color-border;
+    border-radius: $radius-sm;
+    background-color: $color-light;
+    color: $color-text;
+    transition: border-color $transition, box-shadow $transition;
+
+    &:focus {
+        outline: none;
+        border-color: $color-primary;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+
+    &--dark {
+        background-color: $color-dark-card;
+        border-color: $color-dark-border;
+        color: $color-light;
+    }
+}
+
+.textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.custom-check {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 1px solid $color-border;
+    border-radius: $radius-sm;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: border-color $transition, background-color $transition;
+
+    &:hover {
+        border-color: $color-primary;
+    }
+
+    &--plain {
+        border: none;
+        padding: 0;
+        justify-content: flex-start;
+        margin-bottom: 20px;
+        font-size: 13px;
+        color: $color-text-muted;
+    }
+
+    &__left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    input {
+        position: absolute;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    &__box {
+        width: 18px;
+        height: 18px;
+        border: 2px solid $color-border;
+        border-radius: 3px;
+        flex-shrink: 0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: background-color $transition, border-color $transition;
+
+        &::after {
+            content: "";
+            width: 9px;
+            height: 5px;
+            border-left: 2px solid $color-light;
+            border-bottom: 2px solid $color-light;
+            transform: rotate(-45deg) scale(0);
+            transition: transform 0.15s ease;
+        }
+    }
+
+    input:checked + &__box {
+        background-color: $color-primary;
+        border-color: $color-primary;
+
+        &::after {
+            transform: rotate(-45deg) scale(1);
+        }
+    }
+
+    &__price {
+        font-size: 13px;
+        font-weight: 700;
+        color: $color-primary;
+    }
+}
+
+// Страница Программ (фильтры)
+.filters-bar {
+    @include flex-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 36px;
+
+    &__tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
+
+.audience-switch {
+    display: inline-flex;
+    border: 1px solid $color-border;
+    border-radius: $radius-sm;
+    overflow: hidden;
+
+    &__btn {
+        padding: 10px 20px;
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        background-color: $color-light;
+        color: $color-text-muted;
+        border: none;
+        cursor: pointer;
+
+        &.is-active {
+            background-color: $color-primary;
+            color: $color-light;
+        }
+    }
+}
+
+.tab-btn {
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: $color-text-muted;
+    cursor: pointer;
+
+    &.is-active,
+    &:hover {
+        color: $color-primary;
+        border-bottom-color: $color-primary;
+    }
+}
+
+// Калькулятор + кастомизация jQuery UI
+.calc-layout {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 32px;
+    align-items: start;
+
+    @include tablet {
+        grid-template-columns: 1fr;
+    }
+
+    &__panel {
+        background-color: $color-light;
+        border: 1px solid $color-border;
+        padding: 36px;
+
+        @include mobile {
+            padding: 24px;
+        }
+    }
+
+    &__summary {
+        background-color: $color-dark;
+        color: $color-light;
+        padding: 36px;
+        position: sticky;
+        top: 100px;
+
+        @include mobile {
+            padding: 24px;
+        }
+    }
+
+    &__total-row {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+        margin: 10px 0 24px;
+    }
+
+    &__total-num {
+        font-family: $font-heading;
+        font-size: 52px;
+        font-weight: 700;
+        line-height: 1;
+        color: $color-primary;
+    }
+
+    &__breakdown {
+        border-top: 1px solid $color-dark-border;
+        border-bottom: 1px solid $color-dark-border;
+        padding: 18px 0;
+        margin-bottom: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-size: 14px;
+
+        li {
+            @include flex-between;
+            color: $color-text-light;
+
+            strong {
+                color: $color-light;
+            }
+        }
+    }
+}
+
+.term-pills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+
+    &__btn {
+        padding: 10px;
+        border: 1px solid $color-border;
+        background-color: $color-light;
+        border-radius: $radius-sm;
+        font-weight: 600;
+        cursor: pointer;
+
+        &.is-active {
+            background-color: $color-primary;
+            border-color: $color-primary;
+            color: $color-light;
+        }
+    }
+}
+
+.slider-header {
+    @include flex-between;
+    margin-bottom: 12px;
+
+    &__value {
+        font-family: $font-heading;
+        font-size: 22px;
+        font-weight: 700;
+        color: $color-primary;
+    }
+}
+
+.slider-bounds {
+    @include flex-between;
+    font-size: 12px;
+    color: $color-text-muted;
+    margin-top: 8px;
+}
+
+// Переопределение стилей jQuery UI (чистый валидный CSS без сторонней темы)
+.ui-slider {
+    position: relative;
+    height: 6px;
+    background-color: $color-border;
+    border-radius: 3px;
+    margin: 14px 0 8px;
+
+    .ui-slider-range {
+        position: absolute;
+        height: 100%;
+        background-color: $color-primary;
+        border-radius: 3px;
+    }
+
+    .ui-slider-handle {
+        position: absolute;
+        top: 50%;
+        width: 20px;
+        height: 20px;
+        margin-top: -10px;
+        margin-left: -10px;
+        background-color: $color-primary;
+        border: 3px solid $color-light;
+        border-radius: 50%;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+        cursor: grab;
+        outline: none;
+    }
+}
+
+.ui-datepicker {
+    background-color: $color-light;
+    border: 1px solid $color-border;
+    border-radius: $radius-sm;
+    padding: 14px;
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.14);
+    z-index: 150 !important;
+    display: none;
+
+    &-header {
+        @include flex-between;
+        margin-bottom: 10px;
+        font-weight: 700;
+    }
+
+    &-prev,
+    &-next {
+        cursor: pointer;
+        padding: 4px 8px;
+        color: $color-primary;
+        font-size: 12px;
+    }
+
+    &-calendar {
+        border-collapse: collapse;
+        width: 100%;
+
+        th {
+            font-size: 12px;
+            color: $color-text-muted;
+            padding: 4px 6px;
+        }
+
+        td a {
+            display: block;
+            text-align: center;
+            padding: 6px 8px;
+            font-size: 13px;
+            border-radius: 3px;
+
+            &:hover,
+            &.ui-state-active {
+                background-color: $color-primary;
+                color: $color-light;
+            }
+        }
+    }
+}
+
+// Страница Страховой случай (шаги и FAQ)
+.emergency-box {
+    background-color: $color-primary;
+    color: $color-light;
+    padding: 32px 36px;
+    min-width: 320px;
+
+    @include mobile {
+        width: 100%;
+        min-width: auto;
+    }
+
+    &__label {
+        font-size: 12px;
+        opacity: 0.85;
+        margin-bottom: 8px;
+    }
+
+    &__phone {
+        display: block;
+        font-family: $font-heading;
+        font-size: 32px;
+        font-weight: 700;
+        margin-bottom: 14px;
+    }
+
+    &__link {
+        display: inline-block;
+        padding-top: 12px;
+        border-top: 1px solid rgba(255, 255, 255, 0.28);
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border: 1px solid $color-border;
+
+    @include tablet {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include mobile {
+        grid-template-columns: 1fr;
+    }
+}
+
+.step-card {
+    padding: 28px;
+    border-right: 1px solid $color-border;
+    background-color: $color-light;
+
+    &:last-child {
+        border-right: none;
+    }
+
+    @include tablet {
+        border-bottom: 1px solid $color-border;
+    }
+
+    &__num {
+        font-family: $font-heading;
+        font-size: 34px;
+        font-weight: 700;
+        color: $color-primary;
+        margin-bottom: 14px;
+    }
+
+    &__title {
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+
+    &__desc {
+        font-size: 14px;
+        color: $color-text-muted;
+    }
+}
+
+.claims-split {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 48px;
+    align-items: start;
+
+    @include tablet {
+        grid-template-columns: 1fr;
+    }
+}
+
+.situation-card {
+    background-color: $color-primary;
+    color: $color-light;
+    padding: 28px;
+    margin-top: 20px;
+    border-radius: $radius-sm;
+
+    &__title {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    &__text {
+        font-size: 14px;
+        opacity: 0.92;
+    }
+}
+
+.faq-accordion {
+    .faq-item__header {
+        position: relative;
+        padding: 20px 36px 20px 0;
+        border-top: 1px solid $color-border;
+        font-size: 16px;
+        font-weight: 700;
+        cursor: pointer;
+
+        &::after {
+            content: "+";
+            position: absolute;
+            right: 4px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 22px;
+            color: $color-primary;
+        }
+
+        &.ui-accordion-header-active::after {
+            content: "−";
+        }
+    }
+
+    .faq-item__body {
+        padding: 0 0 20px;
+        font-size: 14px;
+        color: $color-text-muted;
+    }
+}
+
+// Страница О компании и Яндекс Карта
+.metrics-matrix {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: $color-dark;
+
+    @include mobile {
+        grid-template-columns: 1fr;
+    }
+
+    &__cell {
+        padding: 32px;
+        border: 1px solid $color-dark-border;
+        color: $color-light;
+    }
+
+    &__val {
+        font-family: $font-heading;
+        font-size: 38px;
+        font-weight: 700;
+        color: $color-primary;
+    }
+
+    &__label {
+        font-size: 12px;
+        text-transform: uppercase;
+        color: $color-text-light;
+        margin-top: 6px;
+    }
+}
+
+.branches-board {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    background-color: $color-light;
+    border: 1px solid $color-border;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.06);
+
+    @include tablet {
+        grid-template-columns: 1fr;
+    }
+
+    &__list {
+        max-height: 480px;
+        overflow-y: auto;
+        border-right: 1px solid $color-border;
+
+        @include tablet {
+            max-height: 300px;
+            border-right: none;
+            border-bottom: 1px solid $color-border;
+        }
+    }
+
+    &__map {
+        width: 100%;
+        height: 480px;
+        background-color: #E5E7EB;
+
+        @include mobile {
+            height: 340px;
+        }
+    }
+}
+
+.branch-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 20px 22px;
+    border-bottom: 1px solid $color-border;
+    cursor: pointer;
+    transition: background-color $transition, color $transition;
+
+    &:hover {
+        background-color: $color-gray-bg;
+    }
+
+    &.is-active {
+        background-color: $color-primary;
+        color: $color-light;
+
+        .branch-item__num,
+        .branch-item__meta {
+            color: rgba(255, 255, 255, 0.88);
+        }
+    }
+
+    &__num {
+        font-family: $font-heading;
+        font-size: 16px;
+        font-weight: 700;
+        color: $color-primary;
+    }
+
+    &__name {
+        font-weight: 700;
+        margin-bottom: 4px;
+    }
+
+    &__meta {
+        font-size: 13px;
+        color: $color-text-muted;
+    }
+}
+
+.feedback-dark {
+    background-color: $color-dark;
+    color: $color-light;
+    padding: 48px;
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 40px;
+
+    @include tablet {
+        grid-template-columns: 1fr;
+        padding: 28px;
+    }
+}

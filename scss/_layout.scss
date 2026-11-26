@@ -1,0 +1,421 @@
+﻿// Шапка
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: $color-dark;
+    color: $color-light;
+    border-bottom: 1px solid $color-dark-border;
+
+    &__topbar {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        font-size: 12px;
+        color: $color-text-light;
+
+        @include mobile {
+            display: none;
+        }
+    }
+
+    &__topbar-inner {
+        @include flex-between;
+        height: 36px;
+    }
+
+    &__topbar-info {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+    }
+
+    &__main {
+        @include flex-between;
+        height: 76px;
+        gap: 20px;
+    }
+
+    &__actions {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+
+        @include tablet {
+            .header__phone,
+            .btn {
+                display: none;
+            }
+        }
+    }
+
+    &__phone {
+        display: flex;
+        flex-direction: column;
+        text-align: right;
+        white-space: nowrap;
+
+        span {
+            font-size: 11px;
+            color: $color-text-light;
+        }
+
+        a {
+            font-size: 14px;
+            font-weight: 700;
+            color: $color-light;
+
+            &:hover {
+                color: $color-primary;
+            }
+        }
+    }
+}
+
+// Логотип
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+
+    &__icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    &__text {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__name {
+        font-family: $font-heading;
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 1;
+        letter-spacing: 0.02em;
+        color: $color-light;
+
+        span {
+            color: $color-primary;
+        }
+    }
+
+    &__slogan {
+        font-size: 11px;
+        color: $color-text-light;
+        margin-top: 3px;
+    }
+}
+
+// Переключатель языка
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    &__btn {
+        background: none;
+        border: none;
+        color: $color-text-light;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        padding: 2px 5px;
+        border-radius: 3px;
+        transition: color $transition, background-color $transition;
+
+        &:hover {
+            color: $color-light;
+        }
+
+        &.is-active {
+            color: $color-light;
+            background-color: $color-primary;
+        }
+    }
+}
+
+// Навигация
+.nav {
+    @include tablet {
+        position: fixed;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        height: calc(100vh - 76px);
+        background-color: $color-dark;
+        padding: 32px 24px;
+        transform: translateX(100%);
+        transition: transform $transition;
+        z-index: 99;
+        overflow-y: auto;
+
+        &.is-open {
+            transform: translateX(0);
+        }
+    }
+
+    &__list {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+
+        @include laptop {
+            gap: 18px;
+        }
+
+        @include tablet {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 20px;
+        }
+    }
+
+    &__link {
+        position: relative;
+        font-size: 14px;
+        font-weight: 500;
+        color: $color-text-light;
+        padding: 8px 0;
+        white-space: nowrap;
+        transition: color $transition;
+
+        &:hover,
+        &.is-active {
+            color: $color-light;
+        }
+
+        &.is-active::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 2px;
+            background-color: $color-primary;
+        }
+
+        @include tablet {
+            font-size: 20px;
+        }
+    }
+
+    &__mobile-extra {
+        display: none;
+
+        @include tablet {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid $color-dark-border;
+        }
+    }
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 36px;
+    height: 36px;
+    background: none;
+    border: 1px solid $color-dark-border;
+    border-radius: $radius-sm;
+    padding: 7px;
+    cursor: pointer;
+
+    @include tablet {
+        display: flex;
+    }
+
+    span {
+        display: block;
+        width: 100%;
+        height: 2px;
+        background-color: $color-light;
+        transition: transform $transition, opacity $transition;
+    }
+
+    &.is-open span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    &.is-open span:nth-child(2) {
+        opacity: 0;
+    }
+
+    &.is-open span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+}
+
+// Подвал
+.footer {
+    background-color: $color-dark;
+    color: $color-text-light;
+    padding: 64px 0 28px;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+        gap: 40px;
+        padding-bottom: 44px;
+        border-bottom: 1px solid $color-dark-border;
+
+        @include tablet {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        @include mobile {
+            grid-template-columns: 1fr;
+            gap: 28px;
+        }
+    }
+
+    &__desc {
+        margin: 16px 0 20px;
+        font-size: 13px;
+        max-width: 260px;
+    }
+
+    &__socials {
+        display: flex;
+        gap: 10px;
+    }
+
+    &__social {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        background-color: $color-primary;
+        color: $color-light;
+        font-size: 12px;
+        font-weight: 700;
+        border-radius: $radius-sm;
+        transition: background-color $transition;
+
+        &:hover {
+            background-color: $color-primary-hover;
+        }
+    }
+
+    &__title {
+        font-family: $font-heading;
+        font-size: 16px;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: $color-light;
+        margin-bottom: 16px;
+    }
+
+    &__links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-size: 14px;
+
+        a:hover {
+            color: $color-light;
+        }
+    }
+
+    &__bottom {
+        @include flex-between;
+        padding-top: 24px;
+        font-size: 12px;
+
+        @include mobile {
+            flex-direction: column;
+            gap: 10px;
+            text-align: center;
+        }
+    }
+}
+
+// Модальное окно и Toast-уведомление
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: rgba(15, 17, 21, 0.75);
+
+    &.is-open {
+        display: flex;
+    }
+
+    &__dialog {
+        position: relative;
+        width: 100%;
+        max-width: 480px;
+        background-color: $color-light;
+        border-radius: $radius-md;
+        padding: 36px;
+        box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35);
+
+        @include mobile {
+            padding: 24px;
+        }
+    }
+
+    &__close {
+        position: absolute;
+        top: 16px;
+        right: 16px;
+        width: 32px;
+        height: 32px;
+        border: none;
+        background-color: $color-gray-bg;
+        border-radius: $radius-sm;
+        font-size: 20px;
+        cursor: pointer;
+
+        &:hover {
+            background-color: $color-border;
+        }
+    }
+
+    &__title {
+        font-family: $font-heading;
+        font-size: 28px;
+        text-transform: uppercase;
+        margin-bottom: 8px;
+    }
+
+    &__subtitle {
+        font-size: 14px;
+        color: $color-text-muted;
+        margin-bottom: 24px;
+    }
+}
+
+.toast {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 300;
+    background-color: $color-dark;
+    color: $color-light;
+    border-left: 4px solid $color-primary;
+    padding: 16px 22px;
+    border-radius: $radius-sm;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    font-size: 14px;
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+    transition: opacity $transition, transform $transition;
+
+    &.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,30 @@
+﻿// Цветовая палитра
+$color-dark: #18191B;
+$color-dark-card: #222428;
+$color-dark-border: #2E3138;
+$color-primary: #2563EB;
+$color-primary-hover: #1D4ED8;
+$color-primary-soft: rgba(37, 99, 235, 0.1);
+$color-light: #FFFFFF;
+$color-gray-bg: #F3F4F6;
+$color-border: #E5E7EB;
+$color-text: #18191B;
+$color-text-muted: #6B7280;
+$color-text-light: #B0B5BD;
+$color-success: #10B981;
+$color-danger: #EF4444;
+
+// Типографика
+$font-heading: 'Oswald', 'Arial Narrow', sans-serif;
+$font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+// Размеры и радиусы
+$container-width: 1240px;
+$radius-sm: 4px;
+$radius-md: 6px;
+$transition: 0.25s ease;
+
+// Брейкпоинты адаптивности
+$bp-laptop: 1199px;
+$bp-tablet: 991px;
+$bp-mobile: 767px;
