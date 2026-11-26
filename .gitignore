@@ -1,0 +1,9 @@
+.vs/
+.vscode/
+node_modules/
+*.suo
+*.user
+*.sln.docstates
+.DS_Store
+Thumbs.db
+css/main.css.map
