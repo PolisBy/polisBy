@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет — ПолисБай</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__topbar">
+      <div class="container header__topbar-inner">
+        <div class="header__topbar-info">
+          <div class="header__topbar-links">
+            <a href="verify.html">Проверить полис</a>
+            <a href="news.html">Новости и акции</a>
+            <a href="cabinet.html" class="is-active">Личный кабинет</a>
+            <a href="documents.html">Документы</a>
+          </div>
+          <span>г. Минск, пр. Независимости, 58</span>
+        </div>
+        <div class="lang-switch" aria-label="Выбор языка">
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru">RU</button>
+          <button type="button" class="lang-switch__btn" data-lang="by">BY</button>
+          <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container header__main">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="Логотип ПолисБай" class="logo__icon" width="42" height="42">
+        <span class="logo__text">
+          <span class="logo__name">Полис<span>Бай</span></span>
+          <span class="logo__slogan" data-i18n="brand_slogan">Защита, которой доверяют</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link" data-i18n="nav_home">Главная</a></li>
+          <li><a href="programs.html" class="nav__link" data-i18n="nav_programs">Программы</a></li>
+          <li><a href="calculator.html" class="nav__link" data-i18n="nav_calculator">Калькулятор</a></li>
+          <li><a href="claims.html" class="nav__link" data-i18n="nav_claims">Страховой случай</a></li>
+          <li><a href="contacts.html" class="nav__link" data-i18n="nav_about">О компании</a></li>
+        </ul>
+        <div class="nav__mobile-extra">
+          <a href="tel:+375173004567">+375 (17) 300-45-67</a>
+          <button type="button" class="btn btn--primary" data-open-modal data-i18n="btn_request">ОСТАВИТЬ ЗАЯВКУ</button>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="header__phone">
+          <span>Единый номер 24/7</span>
+          <a href="tel:+375173004567">+375 (17) 300-45-67</a>
+        </div>
+        <button type="button" class="btn btn--primary btn--sm" data-open-modal data-i18n="btn_request">ОСТАВИТЬ ЗАЯВКУ</button>
+        <button type="button" class="burger" id="burger-btn" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--compact" style="background-image: url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&amp;fit=crop&amp;w=1600&amp;q=80');">
+      <div class="container">
+        <div class="hero__inner">
+          <span class="eyebrow eyebrow--light">Клиентский сервис</span>
+          <h1 class="hero__title">ЛИЧНЫЙ КАБИНЕТ</h1>
+          <p class="hero__subtitle">Управляйте действующими электронными полисами, просматривайте сохранённые расчёты и подавайте заявки в один клик.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gray">
+      <div class="container">
+        <div class="profile-bar">
+          <div class="profile-bar__user">
+            <div class="profile-bar__avatar">АБ</div>
+            <div>
+              <h2 style="font-size: 20px; font-weight: 700;">Бондарчук Арина Александровна</h2>
+              <p style="font-size: 13px; color: #6B7280;">ID клиента: PB-10492 • г. Минск • +375 (29) 650-12-34</p>
+            </div>
+          </div>
+          <a href="calculator.html" class="btn btn--primary btn--sm">НОВЫЙ РАСЧЁТ</a>
+        </div>
+
+        <div class="filters-bar__tabs" style="margin-bottom: 24px;">
+          <button type="button" class="tab-btn is-active js-cabinet-tab" data-tab="tab-policies">Мои полисы</button>
+          <button type="button" class="tab-btn js-cabinet-tab" data-tab="tab-orders">Заявки и расчёты</button>
+          <button type="button" class="tab-btn js-cabinet-tab" data-tab="tab-profile">Профиль</button>
+        </div>
+
+        <div id="tab-policies" class="js-cabinet-pane">
+          <div class="policies-grid">
+            <article class="policy-card">
+              <div class="policy-card__top">
+                <span class="policy-card__num">BY-2026-84920</span>
+                <span class="status-badge status-badge--active">Активен</span>
+              </div>
+              <h3 style="font-size: 18px; font-weight: 700;">Автокаско / ОСГО «Оптимальный»</h3>
+              <div class="policy-card__meta">
+                <div><span>Срок действия</span><strong>15.03.2026 — 14.03.2027</strong></div>
+                <div><span>Страховая сумма</span><strong>50 000 BYN</strong></div>
+              </div>
+              <div class="program-card__btns">
+                <a href="verify.html" class="btn btn--primary btn--sm">Проверить статус</a>
+                <a href="claims.html" class="btn btn--outline-dark btn--sm">Страховой случай</a>
+              </div>
+            </article>
+
+            <article class="policy-card">
+              <div class="policy-card__top">
+                <span class="policy-card__num">BY-2026-99412</span>
+                <span class="status-badge status-badge--active">Активен</span>
+              </div>
+              <h3 style="font-size: 18px; font-weight: 700;">Страхование имущества «Мой дом»</h3>
+              <div class="policy-card__meta">
+                <div><span>Срок действия</span><strong>10.09.2026 — 09.09.2027</strong></div>
+                <div><span>Страховая сумма</span><strong>80 000 BYN</strong></div>
+              </div>
+              <div class="program-card__btns">
+                <a href="verify.html" class="btn btn--primary btn--sm">Проверить статус</a>
+                <a href="claims.html" class="btn btn--outline-dark btn--sm">Страховой случай</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="tab-orders" class="js-cabinet-pane" style="display: none;">
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Услуга / Заявка</th>
+                  <th>Дата</th>
+                  <th>Стоимость / Контакт</th>
+                  <th>Статус</th>
+                </tr>
+              </thead>
+              <tbody id="cabinet-orders-body">
+                <tr>
+                  <td>Онлайн-расчёт (Автокаско / ОСГО)</td>
+                  <td>15.03.2026</td>
+                  <td><strong>340 BYN</strong></td>
+                  <td><span class="status-badge status-badge--active">Оформлен</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="tab-profile" class="js-cabinet-pane" style="display: none;">
+          <div class="calc-layout__panel">
+            <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 16px;">Персональные данные</h3>
+            <div class="form-row">
+              <div><label class="form-group__label" for="prof-name">ФИО</label><input id="prof-name" type="text" class="input" value="Бондарчук Арина Александровна"></div>
+              <div><label class="form-group__label" for="prof-email">E-mail</label><input id="prof-email" type="email" class="input" value="client@polisby.by"></div>
+            </div>
+            <button type="button" class="btn btn--primary btn--sm" onclick="window.showToast('Настройки профиля сохранены.');">СОХРАНИТЬ</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">
+            <img src="img/logo.svg" alt="ПолисБай" class="logo__icon" width="42" height="42">
+            <span class="logo__text">
+              <span class="logo__name">Полис<span>Бай</span></span>
+              <span class="logo__slogan" data-i18n="brand_slogan">Защита, которой доверяют</span>
+            </span>
+          </a>
+          <p class="footer__desc">Надёжное страхование жизни, авто, имущества и путешествий по всей Республике Беларусь.</p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social" aria-label="VK">VK</a>
+            <a href="#" class="footer__social" aria-label="Telegram">TG</a>
+            <a href="#" class="footer__social" aria-label="Instagram">IG</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__title">Навигация</h3>
+          <ul class="footer__links">
+            <li><a href="programs.html">Программы страхования</a></li>
+            <li><a href="calculator.html">Онлайн-калькулятор</a></li>
+            <li><a href="claims.html">Страховой случай</a></li>
+            <li><a href="contacts.html">О компании и филиалы</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Сервисы</h3>
+          <ul class="footer__links">
+            <li><a href="cabinet.html">Личный кабинет</a></li>
+            <li><a href="verify.html">Проверить полис</a></li>
+            <li><a href="news.html">Новости и акции</a></li>
+            <li><a href="documents.html">Правила и документы</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__links">
+            <li>г. Минск, пр. Независимости, 58</li>
+            <li><a href="tel:+375173004567">+375 (17) 300-45-67</a></li>
+            <li><a href="mailto:info@polisby.by">info@polisby.by</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2027 ЗАСО «ПолисБай». Все права защищены.</span>
+        <span>г. Минск, Республика Беларусь</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="quote-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="modal-close" aria-label="Закрыть окно">×</button>
+      <h2 class="modal__title" id="modal-title">ОФОРМИТЬ ПОЛИС</h2>
+      <p class="modal__subtitle">Оставьте номер телефона, и менеджер подготовит персональный расчёт.</p>
+      <form class="js-lead-form">
+        <div class="form-group">
+          <label class="form-group__label" for="modal-name">Ваше имя</label>
+          <input type="text" id="modal-name" class="input" name="name" placeholder="Александр" required>
+        </div>
+        <div class="form-group">
+          <label class="form-group__label" for="modal-phone">Телефон</label>
+          <input type="tel" id="modal-phone" class="input" name="phone" placeholder="+375 (29) ___-__-__" required>
+        </div>
+        <div class="form-group">
+          <label class="form-group__label" for="modal-type">Вид страхования</label>
+          <select id="modal-type" class="select" name="type">
+            <option value="Автокаско / ОСГО">Автокаско / ОСГО</option>
+            <option value="ДМС Здоровье">ДМС «Здоровье»</option>
+            <option value="Страхование имущества">Страхование имущества</option>
+            <option value="Путешествия">Путешествия</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary" style="width: 100%;">ОТПРАВИТЬ ЗАЯВКУ</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/portal.js"></script>
+</body>
+</html>
