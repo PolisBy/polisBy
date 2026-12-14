@@ -1,4 +1,4 @@
-﻿// Шапка
+// Шапка
 .header {
     position: sticky;
     top: 0;
@@ -418,4 +418,20 @@
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+.header__topbar-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  a {
+    color: $color-text-light;
+    transition: color $transition;
+
+    &:hover,
+    &.is-active {
+      color: $color-light;
+    }
+  }
 }

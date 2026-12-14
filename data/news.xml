@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<news_list>
+  <item id="1" category="promo" featured="true">
+    <category_label>Акция</category_label>
+    <date>12.11.2026</date>
+    <title>Скидка 15% на полис Автокаско при оформлении онлайн</title>
+    <excerpt>До конца сезона оформите электронный полис Автокаско через калькулятор на сайте и получите мгновенную выгоду 15% и эвакуатор в подарок.</excerpt>
+    <image>https://images.unsplash.com/photo-1549317661-bd82c8ce0729?auto=format&amp;fit=crop&amp;w=900&amp;q=80</image>
+  </item>
+  <item id="2" category="news" featured="false">
+    <category_label>Новости компании</category_label>
+    <date>05.11.2026</date>
+    <title>Открытие обновлённого центра урегулирования на ул. Денисовской</title>
+    <excerpt>Время ожидания осмотра автомобиля в новом офисе в Минске сокращено до 15 минут благодаря электронной очереди.</excerpt>
+    <image>https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+  </item>
+  <item id="3" category="tips" featured="false">
+    <category_label>Советы</category_label>
+    <date>28.10.2026</date>
+    <title>Как оформить европротокол при мелком ДТП в Беларуси</title>
+    <excerpt>Пошаговая памятка для водителей: лимит возмещения до 800 евро, необходимые фото и заполнение бланка без вызова ГАИ.</excerpt>
+    <image>https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+  </item>
+  <item id="4" category="promo" featured="false">
+    <category_label>Акция</category_label>
+    <date>18.10.2026</date>
+    <title>Семейный пакет ДМС + Защита квартиры со скидкой 30%</title>
+    <excerpt>Объединяйте два полиса в один договор и экономьте до 30% от базового тарифа для всей семьи.</excerpt>
+    <image>https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+  </item>
+  <item id="5" category="tips" featured="false">
+    <category_label>Советы</category_label>
+    <date>04.10.2026</date>
+    <title>Что важно проверить в медицинской страховке перед поездкой</title>
+    <excerpt>Разбираем покрытие активного отдыха, телемедицину и работу круглосуточного ассистанса за границей.</excerpt>
+    <image>https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image>
+  </item>
+</news_list>

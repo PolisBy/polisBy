@@ -1,4 +1,4 @@
-﻿// Главная Hero-секция и компактный Hero внутренних страниц
+// Главная Hero-секция и компактный Hero внутренних страниц
 .hero {
     position: relative;
     background-color: $color-dark;
@@ -1128,4 +1128,261 @@
         grid-template-columns: 1fr;
         padding: 28px;
     }
+}
+
+// Личный кабинет, Проверка полиса, Новости и Документы
+.profile-bar {
+  @include flex-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: $color-light;
+  border: 1px solid $color-border;
+  padding: 24px 28px;
+  margin-bottom: 28px;
+
+  &__user {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__avatar {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: $color-primary;
+    color: $color-light;
+    font-family: $font-heading;
+    font-size: 22px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.policies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 36px;
+
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+}
+
+.policy-card {
+  background-color: $color-light;
+  border: 1px solid $color-border;
+  padding: 26px;
+  border-radius: $radius-sm;
+
+  &__top {
+    @include flex-between;
+    margin-bottom: 14px;
+  }
+
+  &__num {
+    font-family: $font-heading;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  &__meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 16px 0 20px;
+    padding: 14px 0;
+    border-top: 1px solid $color-border;
+    border-bottom: 1px solid $color-border;
+    font-size: 13px;
+
+    span {
+      display: block;
+      color: $color-text-muted;
+    }
+  }
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 3px;
+
+  &--active {
+    background-color: rgba(16, 185, 129, 0.14);
+    color: #047857;
+  }
+
+  &--expired {
+    background-color: rgba(239, 68, 68, 0.14);
+    color: #B91C1C;
+  }
+}
+
+.data-table-wrap {
+  overflow-x: auto;
+  background-color: $color-light;
+  border: 1px solid $color-border;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+
+  th,
+  td {
+    text-align: left;
+    padding: 14px 18px;
+    border-bottom: 1px solid $color-border;
+  }
+
+  th {
+    background-color: $color-gray-bg;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: $color-text-muted;
+  }
+}
+
+.verify-box {
+  max-width: 760px;
+  margin: 0 auto;
+  background-color: $color-light;
+  border: 1px solid $color-border;
+  padding: 36px;
+
+  @include mobile {
+    padding: 24px;
+  }
+
+  &__form {
+    display: flex;
+    gap: 12px;
+
+    @include mobile {
+      flex-direction: column;
+    }
+  }
+
+  &__samples {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    font-size: 13px;
+    color: $color-text-muted;
+  }
+}
+
+.sample-chip {
+  background-color: $color-gray-bg;
+  border: 1px solid $color-border;
+  padding: 4px 10px;
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover {
+    border-color: $color-primary;
+    color: $color-primary;
+  }
+}
+
+.verify-result {
+  max-width: 760px;
+  margin: 24px auto 0;
+  background-color: $color-light;
+  border: 1px solid $color-border;
+  padding: 28px 36px;
+  display: none;
+
+  &.is-visible {
+    display: block;
+  }
+}
+
+.news-featured {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  background-color: $color-dark;
+  color: $color-light;
+  margin-bottom: 36px;
+  overflow: hidden;
+
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+  }
+
+  &__body {
+    padding: 40px;
+
+    @include mobile {
+      padding: 24px;
+    }
+  }
+}
+
+.doc-row {
+  @include flex-between;
+  gap: 20px;
+  background-color: $color-light;
+  border: 1px solid $color-border;
+  padding: 20px 24px;
+  margin-bottom: 12px;
+  transition: border-color $transition;
+
+  @include mobile {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  &:hover {
+    border-color: $color-primary;
+  }
+
+  &__info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__badge {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    background-color: $color-primary-soft;
+    color: $color-primary;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: $radius-sm;
+  }
+
+  &__title {
+    font-weight: 700;
+    margin-bottom: 3px;
+  }
+
+  &__meta {
+    font-size: 12px;
+    color: $color-text-muted;
+  }
 }

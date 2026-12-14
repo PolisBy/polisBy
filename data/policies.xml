@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policies>
+  <policy number="BY-2026-84920" status="active">
+    <program>Автокаско / ОСГО «Оптимальный»</program>
+    <holder>Бондарчук А. А.</holder>
+    <valid_from>15.03.2026</valid_from>
+    <valid_to>14.03.2027</valid_to>
+    <coverage>50 000 BYN</coverage>
+    <city>г. Минск</city>
+  </policy>
+  <policy number="BY-2026-51204" status="active">
+    <program>ДМС «Здоровье Плюс»</program>
+    <holder>Ковалёв И. С.</holder>
+    <valid_from>01.05.2026</valid_from>
+    <valid_to>30.04.2027</valid_to>
+    <coverage>35 000 BYN</coverage>
+    <city>г. Минск</city>
+  </policy>
+  <policy number="BY-2026-99412" status="active">
+    <program>Страхование имущества «Мой дом»</program>
+    <holder>Сидорова Е. В.</holder>
+    <valid_from>10.09.2026</valid_from>
+    <valid_to>09.09.2027</valid_to>
+    <coverage>80 000 BYN</coverage>
+    <city>г. Гродно</city>
+  </policy>
+  <policy number="BY-2025-10398" status="expired">
+    <program>Полис выезжающего за рубеж</program>
+    <holder>Петров Д. Н.</holder>
+    <valid_from>01.07.2025</valid_from>
+    <valid_to>15.07.2025</valid_to>
+    <coverage>30 000 EUR</coverage>
+    <city>г. Брест</city>
+  </policy>
+</policies>
